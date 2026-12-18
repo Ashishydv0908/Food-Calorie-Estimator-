@@ -18,7 +18,7 @@ Diagrams (ER, use case, DFD 0/1/2, architecture, Gantt, SDLC) are in /docs.
 🚀 Getting Started
 
 Run the Android app Clone the repo
-git clone https://github.com/nakshatrasharma0012-svg/Food-Calorie-Estimation-by-Image-Processing).git
+git clone https://github.com/Ashishyadav0908-svg/Food-Calorie-Estimation-by-Image-Processing).git
 
 Open the Food folder in Android Studio. Let Gradle sync, then run on an emulator or device (Android 7.0+). On the login screen use the demo accounts: Admin: admin@food.com User: user@food.com 2. Choose an AI backend (Profile → Settings)
 
